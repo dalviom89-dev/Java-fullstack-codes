@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <h1>Online Job Application Portal</h1>
+        <caption>Apply for your dream job!</caption><br><br>
+
+        <fieldset>
+            <legend>1.Personal Information</legend><br>
+            <label>Full Name: </label>
+            <input type="text" placeholder="Enter your full name" required><br><br>
+
+            <label>Create Password: </label>
+            <input type="password" required><br><br>
+
+            <label>Email Address: </label>  
+            <input type="email" placeholder="example@email.com" required><br><br>
+
+            <label>Mobile Number: </label>
+            <input type="tel" placeholder="10 digit mobile number" required><br><br>
+
+            <label>Age: </label>
+            <input type="number" min="0" max="120"><br><br>
+
+            <label>Date of Birth: </label>
+            <input type="date" required><br><br><br>
+
+            <label>Gender: </label><br>
+            <input type="radio">male
+            <input type="radio">female
+            <input type="radio">other<br><br>
+
+            <label>Current Address: </label><br>
+            <textarea placeholder="Enter your current address" rows="4" cols="50"></textarea><br><br>
+
+            <label>Profile photograph: </label>
+            <input type="file"><br><br>
+
+            <label>Portfolio Link: </label>
+            <input type="url" placeholder="https://example.com"><br><br>
+
+        </fieldset><br><br>
+        <fieldset>
+            <legend>2.Educational Background</legend>
+            <label>Highest Qualification: </label>
+            <select>
+                <option value="">Select qualification</option>
+                <option value="10th">10th</option>
+                <option value="12th">12th</option>
+                <option value="Bachelor">Bachelor's Degree</option>
+                <option value="Master">Master's Degree</option>
+                <option value="PhD">PhD</option>
+            </select><br><br>
+
+            <label>College Name: </label>
+            <input type="text" placeholder="Enter college name" required><br><br>
+
+            <label>Graduation Month: </label>
+            <input type="month"><br><br>
+
+            <label>Preferred Internship Weeks: </label>
+            <input type="week"><br><br>
+
+            <label>Graduation Year: </label>
+            <input type="number"><br><br>
+
+            <label>Certification Completed: </label>
+            <input type="checkbox">Java
+            <input type="checkbox">Python
+            <input type="checkbox">Web Developement<br><br>
+
+            <label>Preferred Interview Date: </label>
+            <input type="date"><br><br>
+        </fieldset><br><br>
+
+        <fieldset>
+            <legend>3.Job Preferrences</legend>
+            <label>Search Job Role: </label>
+            <input type="text" placeholder="Search Job positions"><br><br>
+
+            <label>Select Job Role: </label>
+            <select>
+                <option value="">Select job role</option>
+                <option value="developer">Software Developer</option>
+                <option value="designer">UI/UX Designer</option>
+                <option value="manager">Project Manager</option>
+            </select><br><br>
+
+            <label>Employment Type: </label><br>
+            <input type="checkbox">Full-time
+            <input type="checkbox">Part-time
+            <input type="checkbox">Internship<br><br>
+
+            <label>Expected Monthly Salary(INR): </label>
+            <input type="text"><br><br>
+
+            <label>Preferred Interview time: </label>
+            <input type="time"><br><br>
+
+            <label>Preferred Theme color: </label><br>
+            <input type="color"><br><br>
+
+            <label>coding Confidence(0-10): </label>
+            <input type="range" min="0" max="10"><br><br>
+
+            <label>linkdin Profile: </label>
+            <input type="url" placeholder="https://linkedin.com/in/username"><br><br>
+        </fieldset>
+<br><br>
+        <fieldset>
+            <legend>4. Technical Skills and Experiance</legend>
+            <label>year of experience: </label>
+            <input type="number" min="0"><br><br>
+
+            <label>Preferred Technology: </label>
+            <input type="text"><br><br>
+
+            <label>Technical Skills: </label>
+            <select multiple>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+                <option value="javascript">JavaScript</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+            </select><br><br>
+            <label>Use Ctrl(Windows) or Cmd(Mac) to select multiple options</label>
+            <br><br>
+
+            <label>Upload Resume: </label>
+            <input type="file"><br><br>
+
+            <label>Upload Certificates: </label>
+            <input type="file"><br><br>
+
+            <label>Why should we hire you? </label><br>
+            <textarea rows="4" cols="50" placeholder="Tell us why you are a good fit for this position..."></textarea><br><br>
+        </fieldset><br><br>
+
+        <fieldset>
+            <legend>5. Skill Assessment and Application Status</legend>
+            <label>HTML Skill Level:</label><br>
+            <input type="range" min="0" max="10"><br><br>
+
+            <label>Application Completion:</label>
+            <progress value="70" max="100"></progress><br><br>
+
+            <label>Application Status : Ready for Submission</label><br>
+
+            <br>
+            <input type="checkbox" required> I conform that the information provided is correct.<br><br>
+            </fieldset><br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Reset Form">
+        <input type="button" value="Help">
+        <input type="button" value="Previous Application">
+
+<br><br><br><br><br><br>
+        <h3>Additional Examples</h3>
+
+        <fieldset>
+            <legend>Search Available Jobs</legend>
+            <label>Job Title: </label>
+            <input type="text" >
+            <input type="button" value="Search Jobs"><br><br>
+            </fieldset>
+
+        <fieldset>
+            <legend>Read-only and Disabled Fields</legend>
+            <label>Application ID: </label>
+            <input type="text" placeholder="Application ID" readonly><br><br>
+            
+            <label>Company: </label>
+            <input type="text" placeholder="Company Name" disabled><br><br>
+
+            <input type="button" value="Update Profile">
+        </fieldset>
+
+        <p> Online job Application portal</p>
+        <p>HTML form Practice Assignment</p>
+        <br><br><br><br><br><br><br>
+    </form>
+</body>
+</html>
