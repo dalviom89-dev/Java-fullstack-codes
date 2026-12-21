@@ -1,0 +1,163 @@
+:root{
+
+    --background-color: #FFFFFF;
+    --secondary-background-color: #E2E8F0;
+    --secondary-color: #64748B;
+    --btn-background-color: #0052FF;
+    --image-background-color: #F3F4F6;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+.main-container {
+
+    background-color: var(--background-color);
+    margin: 26.58px 66.46px;
+    font-family: "Poppins",sans-serif;
+}
+.header {
+
+    padding-bottom: 39.87px;
+}
+.heading {
+    
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 47.85px;
+    line-height: 57.42px;
+    letter-spacing: -0.96px;
+}
+.heading-info {
+
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 21.27px;
+    line-height: 31.9px;
+    letter-spacing: 0px;
+    color: var(--secondary-color);
+}
+
+.card-container {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding-top: 20px;
+}
+.card-item {
+    width: auto;
+    padding: 15.95px;
+    border: 2px solid var(--secondary-background-color);
+    border-radius: 18.61px;
+    background-color: var(--background-color);
+}
+.img-box {
+
+    position: relative;
+    width: 100%;
+    
+}
+.main-image {
+
+    border-radius: 12px;
+    width: 100%;
+}
+.overlapping-image {
+
+    position: absolute;
+    background-color: var(--background-color);
+    width: max-content;
+    border-radius: 40px;
+    padding: 10px;
+    top: 0;
+    right: 0;
+    margin-right: 14px;
+    margin-top: 14px;
+}
+.item-info {
+
+    padding-top : 10.61px;
+}
+h3 {
+
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 21.93px;
+    line-height: 28.51px;
+    letter-spacing: 0px;
+}
+.rating { 
+
+    padding-top: 7.98px;
+    display: flex;
+    gap : 6.65px;
+}
+.num-rating{
+
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18.61px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+.count {
+
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 17.94px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: var(--secondary-color);
+}
+.price-details {
+
+    padding-top: 10.63px;
+}
+.discounted-price {
+
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 26.58px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+.actual-price {
+    
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18.61px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+.add-btn {
+
+    margin-top: 10.59px;
+    display: flex;
+    background-color: var(--btn-background-color);
+    border-radius: 10.63px;
+    gap: 10.63px;
+    opacity: 1;
+    padding-top: 13.29px;
+    padding-right: 21.27px;
+    padding-bottom: 14.62px;
+    padding-left: 21.27px;
+    justify-content: center;
+    align-items: center;
+}
+.btn-txt { 
+
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18.61px;
+    line-height: 100%;
+    letter-spacing: 0px;
+
+}
+.checked { 
+
+    color: orange;
+}
