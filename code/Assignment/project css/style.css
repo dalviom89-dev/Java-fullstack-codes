@@ -1,0 +1,227 @@
+.main-container {
+    padding-top: 52.33px;
+    padding-right: 104.67px;
+    padding-bottom: 52.33px;
+    padding-left: 104.67px;
+    background-color: #0B1120;
+
+}
+
+.header-container {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.heading {
+    width: 744.1668090820312;
+    height: 113.8642349243164;
+
+}
+
+.title {
+
+    top: -1.31px;
+    left: -0px;
+    padding-bottom: 1.16px;
+    color: #22C55E;
+
+}
+
+.heading-info {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 41.87px;
+    line-height: 50.24px;
+    letter-spacing: -0.84px;
+    color: white;
+
+}
+
+.heading-text {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 19.63px;
+    line-height: 28.46px;
+    color: #94A3B8;
+
+
+}
+
+
+.view-btn {
+    box-sizing: border-box;
+
+    font-weight: 600;
+    font-size: 18.32px;
+    text-align: center;
+
+    border: 1.31px solid #22C55E;
+    border-radius: 10.47px;
+
+    padding: 13px 13px;
+
+    color: #22C55E;
+
+}
+
+.filter-section {
+    display: flex;
+    flex-direction: row;
+    gap: 15.7px;
+    padding-top: 26.17px;
+}
+
+.filter-destination {
+    border-radius: 10.47px;
+    border-width: 1.31px;
+    padding-top: 10.47px;
+    padding-right: 28.78px;
+    padding-bottom: 11.77px;
+    padding-left: 28.78px;
+    color: white;
+    background-color: #22C55E;
+
+}
+
+.filter-item {
+    border-radius: 10.47px;
+    border-width: 1.31px;
+    padding-top: 10.47px;
+    padding-right: 28.78px;
+    padding-bottom: 11.77px;
+    padding-left: 28.78px;
+    color: #CBD5E1;
+    background-color: #1E293B;
+
+}
+
+.card-container {
+    padding: 28.78px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 31.4px;
+    column-gap: 31.4px;
+}
+
+.card {
+    background-color: #1E293B;
+    border-radius: 15.7px;
+    border-width: 1.31px;
+    width: 549.29px;
+    height: 384.49px;
+
+}
+
+.image {
+    height: max-content;
+    width: max-content;
+}
+
+img {
+    overflow: hidden;
+}
+
+.card-info {
+    width: 546.6722412109375;
+    height: 183.0031280517578;
+    padding-top: 20.93px;
+    padding-right: 20.93px;
+    padding-bottom: 20.95px;
+    padding-left: 20.93px;
+
+}
+
+.place-reating {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #F8FAFC;
+}
+
+.place {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 23.55px;
+    line-height: 30.62px;
+
+}
+
+.reating {
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18.32px;
+    line-height: 100%;
+}
+
+.country {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 17.01px;
+    line-height: 22.11px;
+    color: #94A3B8;
+
+}
+
+hr {
+    color: #263349;
+    width: 504.8055725097656;
+    height: 1.3083332777023315;
+
+}
+
+.price-details {
+    gap: 15.7px;
+    padding-top: 15.7px;
+    padding-right: 20.93px;
+    padding-bottom: 19.41px;
+    padding-left: 20.93px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.price-section {}
+
+.starting-from {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15.7px;
+    line-height: 19.63px;
+    color: #94A3B8;
+
+
+}
+
+.price {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 23.55px;
+    line-height: 28.26px;
+    letter-spacing: 0px;
+    color: #F8FAFC;
+
+}
+
+.explore-btn {
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 17.01px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    width: 115.33332824707031;
+    height: 48.241668701171875;
+    border-radius: 10.47px;
+    padding-top: 10.47px;
+    padding-right: 26.17px;
+    padding-bottom: 11.77px;
+    padding-left: 26.17px;
+    color: #F8FAFC;
+    background-color: #22C55E;
+
+
+
+}
