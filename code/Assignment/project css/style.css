@@ -4,7 +4,7 @@
     padding-bottom: 52.33px;
     padding-left: 104.67px;
     background-color: #0B1120;
-
+    font-family: poppins;
 }
 
 .header-container {
@@ -111,6 +111,7 @@
     border-width: 1.31px;
     width: 549.29px;
     height: 384.49px;
+    overflow: hidden;
 
 }
 
@@ -182,7 +183,9 @@ hr {
     justify-content: space-between;
 }
 
-.price-section {}
+.price-section {
+    
+}
 
 .starting-from {
     font-weight: 400;
