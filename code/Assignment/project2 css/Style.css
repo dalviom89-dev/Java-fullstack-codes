@@ -1,0 +1,159 @@
+.outer-container{
+
+    padding: 96.45px 106.67px;
+    background-color: #FFF7ED;
+}
+
+.main-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 53.33px;
+
+}
+
+.heading{
+    width: 1706.6666259765625;
+    height: 147.33334350585938;
+    padding-bottom: 53.33px;
+
+}
+
+.main-heading{
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 42.67px;
+    line-height: 53.33px;
+
+
+}
+
+.heading-info{
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 21.33px;
+    line-height: 32px;
+    color: #6B7280;
+
+
+}
+
+.view-btn{
+    padding:14.67px 29.33px;
+    border-radius: 10.67px;
+    border: 2.67px solid #EA580C;
+    color:#EA580C;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+
+}
+
+.menu-card{
+    width: 1706.6666259765625;
+    height: 527.066650390625;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 32px;
+    overflow: hidden;
+
+
+
+}
+
+.card{
+    height: 527px;
+    width: 402px;
+    border-radius: 16px;
+    padding: 21.33px;
+    background-color: #ffff;
+}
+
+.image{
+    border-radius: 10.67px;
+    width: 360;
+    height: 286.66668701171875;
+    padding-top: 21px;
+    padding-left: 21px;
+    padding-right: 21px;
+
+}
+
+.dish-info{
+    padding-top: 17.33px;
+
+}
+
+.dish-name{
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 32.4px;
+
+
+}
+
+.food-type{
+    padding-top: 5.33px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 17.33px;
+    line-height: 100%;
+    color: #6B7280;
+
+
+}
+
+.reating{
+    padding-top: 13.33px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18.67px;
+    line-height: 100%;
+
+
+
+}
+
+.price-card{
+    padding-top: 21.33px;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.price{
+    padding: 1.33px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 26.67px;
+    line-height: 100%;
+
+
+}
+
+.add-btn{
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18.67px;
+    line-height: 100%;
+    text-align: center;
+    color: #ffff;
+    background-color: #EA580C;
+    border-radius: 10.67px;
+    width: 104;
+    height: 53.33333206176758;
+    padding-top: 12px;
+    padding-right: 24px;
+    padding-bottom: 13.33px;
+    padding-left: 24px;
+    border-radius: 10.67px;
+
+
+
+}
