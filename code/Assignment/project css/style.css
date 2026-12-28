@@ -52,6 +52,7 @@
 
 .view-btn {
     box-sizing: border-box;
+    height:max-content;
 
     font-weight: 600;
     font-size: 18.32px;
@@ -112,7 +113,7 @@
     width: 549.29px;
     height: 384.49px;
     overflow: hidden;
-
+    padding-bottom: 20px;
 }
 
 .image {
@@ -174,17 +175,15 @@ hr {
 
 .price-details {
     gap: 15.7px;
-    padding-top: 15.7px;
-    padding-right: 20.93px;
-    padding-bottom: 19.41px;
-    padding-left: 20.93px;
+    padding: 15px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    margin-bottom: 50px;
 }
 
 .price-section {
-    
+    /* margin-bottom: 20px; */
 }
 
 .starting-from {
@@ -224,6 +223,7 @@ hr {
     padding-left: 26.17px;
     color: #F8FAFC;
     background-color: #22C55E;
+    height: max-content;
 
 
 
