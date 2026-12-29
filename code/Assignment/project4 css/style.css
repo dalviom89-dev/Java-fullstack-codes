@@ -1,0 +1,325 @@
+.outer-container {
+    background-color: #0B111E;
+    padding: 48.42px;
+    ;
+    display: flex;
+    flex-direction: column;
+    /* gap: 36.32px; */
+
+}
+
+.first-container {
+    /* width: 1937; */
+    height: 122.57577514648438;
+    border-bottom-width: 1.51px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+}
+
+.shopEase {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30.27px;
+    line-height: 42.37px;
+    letter-spacing: -0.76px;
+    vertical-align: middle;
+
+
+}
+
+span {
+    font-family: Space Grotesk;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30.27px;
+    line-height: 42.37px;
+    letter-spacing: -0.76px;
+    vertical-align: middle;
+    color: #22C55E;
+
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.home {
+    padding-top: 12.11px;
+    padding-right: 24.21px;
+    padding-bottom: 12.11px;
+    padding-left: 24.21px;
+    border-radius: 15.13px;
+    background-color: #22C55E;
+    color: black;
+    font-family: Geist;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 21.19px;
+    line-height: 27.24px;
+
+
+}
+
+.filter-menu {
+    padding: 12.11px;
+    color: #F8FAFC;
+    font-family: Geist;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 21.19px;
+    line-height: 27.24px;
+    vertical-align: middle;
+
+
+
+}
+
+.search-fild-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+input {
+    padding-top: 12.11px;
+    padding-right: 24.21px;
+    padding-bottom: 12.11px;
+    padding-left: 24.21px;
+    border-radius: 15131.3px;
+    border-width: 1.51px;
+    background-color: #151D2E;
+    color: #687287;
+
+}
+
+.wishlist-btn {
+    border-radius: 15131.3px;
+
+
+}
+
+.shoping-card {
+    border-radius: 15131.3px;
+
+}
+
+.profile-image {
+    border-radius: 15131.3px;
+    border-width: 1.51px;
+
+}
+
+hr{
+    color: #687287;
+}
+.main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 36.32px;
+}
+
+.second-container {
+    width: 100%;
+height: 441.5234375;
+min-height: 438.85px;
+padding-top: 40.86px;
+padding-bottom: 40.86px;
+border-radius: 30.27px;
+border-width: 1.51px;
+
+}
+
+
+.third-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 18.16px;
+    /* width: ; */
+    height: 145.27499389648438;
+
+}
+
+.selected-filter {
+    padding-right: 88.91px;
+    padding-left: 88.91px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    gap: 12.11px;
+    border-radius: 18.16px;
+    background-color: #22C55E;
+
+
+}
+
+.filter {
+    padding-bottom: 30px;
+    padding-top: 30px;
+    padding-right: 53.89px;
+    padding-left: 53.89px;
+    gap: 12.11px;
+    border-radius: 18.16px;
+    border-width: 1.51px;
+
+    background-color: #263147;
+    color: #F8FAFC;
+
+}
+
+.forth-container {
+
+}
+
+.upper-part {
+    padding-bottom: 20px;
+    height: 46px;
+    width: 1840.15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.training-product {
+    font-family: Space Grotesk;
+font-weight: 700;
+font-style: Bold;
+font-size: 36.32px;
+line-height: 45.4px;
+letter-spacing: -0.38px;
+vertical-align: middle;
+color: #F8FAFC;
+
+
+}
+
+.view-btn {
+    font-family: Geist;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 21.19px;
+line-height: 27.24px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #22C55E;
+}
+
+.cards-container {
+    width: 1840.14990234375;
+height: 607.0087890625;
+display: flex;
+flex-direction: row;
+gap: 30.27px;
+
+
+}
+
+.card {
+height: 607.0087890625;
+border-radius: 24.21px;
+border-width: 1.51px;
+background-color: #263147;
+overflow: hidden;
+
+}
+
+
+
+.product-info {
+    width: 434.3117370605469;
+height: 278.2484436035156;
+gap: 18.16px;
+padding: 24.21px;
+
+}
+
+.name-reating-price {
+    width: 385.88671875;
+height: 138.265625;
+gap: 12.11px;
+display: flex;
+flex-direction: column;
+
+}
+
+.product-name {
+    font-family: Geist;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24.21px;
+line-height: 33.29px;
+color: #F8FAFC;
+}
+
+.reating-reviews {
+    width: 385.88671875;
+height: 31;
+
+
+    display: flex;
+    flex-direction: row;
+    /* justify-content: ; */
+    gap: 6.05px;
+}
+
+.reating {}
+
+.reviews {}
+
+.price-offer {
+    width: 385.88671875;
+height: 49.053123474121094;
+padding-top: 6.05px;
+gap: 12.11px;
+display: flex;
+flex-direction: row;
+
+}
+
+.price {
+    font-family: Space Grotesk;
+font-weight: 700;
+font-style: Bold;
+font-size: 30.27px;
+line-height: 42.37px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #F8FAFC;
+
+}
+
+.offer {
+    font-family: Geist;
+font-weight: 400;
+font-style: Regular;
+font-size: 21.19px;
+line-height: 30.27px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #687287;
+}
+
+.Add-btn{
+    width: 385.88671875;
+height: 67.3453140258789;
+padding-top: 18.16px;
+padding-right: 24.21px;
+padding-bottom: 18.16px;
+padding-left: 24.21px;
+gap: 12.11px;
+border: solid #22C55E;
+border-radius: 15.13px ;
+border-width: 1.51px;
+color: #22C55E;
+
+
+}
