@@ -1,0 +1,630 @@
+.main-container {
+    background-color: #FDF8F0;
+    font-family: Poppins;
+
+}
+
+.header {
+    width: 1920;
+    height: 85;
+    padding-right: 300px;
+    padding-left: 300px;
+    
+    
+
+}
+
+.menu {
+    width: 1320;
+    height: 84;
+    max-width: 1320px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 40px;
+    padding-left: 40px;
+    border-bottom: 1px solid #EEDEC8;
+
+
+}
+
+.sweet {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 38.4px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    /* margin-top: 22.8px; */
+    margin: 0px;
+
+
+}
+
+.svg {
+    width: 1.4166679382324219;
+    height: 12.75;
+    margin-top: 14.17px;
+    left: 19.83px;
+    border-width: 2.83px
+}
+
+.menu-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 36px;
+
+}
+
+.content {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 25.6px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    margin-top: 29px;
+    margin-bottom: 29px;
+
+
+}
+
+.order-btn {
+    width: 133.16000366210938;
+    height: 48.310001373291016;
+    padding-top: 11px;
+    padding-right: 26px;
+    padding-bottom: 12.31px;
+    padding-left: 26px;
+    border-radius: 8px;
+    background-color: #B54D06;
+    color: #FDF8F0;
+
+
+}
+
+hr {
+    height: 0.1px;
+    width: 100%;
+    color: #EEDEC8;
+}
+
+.body {
+    width: 1920;
+    height: 2319.58203125;
+    padding-top: 80px;
+    padding-bottom: 96px;
+    padding-left: 300px;
+    padding-right: 300px;
+    gap: 136px;
+
+
+}
+
+.Explore-card {
+    width: 1320;
+    height: 460;
+    max-width: 1320px;
+    padding-right: 40px;
+    padding-left: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 48px;
+
+
+}
+
+.card-info1 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 596;
+    height: 322;
+    gap: 20px;
+}
+
+h1 {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 54.4px;
+    line-height: 64.19px;
+    letter-spacing: 0px;
+    color: #3E2415;
+    text-align: left;
+}
+
+span {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 54.4px;
+    line-height: 64.19px;
+    letter-spacing: 0px;
+    color: #B54D06;
+
+}
+
+.informations {
+    width: 500;
+    height: 97;
+    max-width: 500px;
+    padding-bottom: 12px;
+    opacity: 1;
+    color: #3E2415;
+    text-align: left;
+
+}
+
+.explore-btn {
+    width: 176.22000122070312;
+    height: 56;
+    padding-top: 15px;
+    padding-right: 34px;
+    padding-bottom: 15px;
+    padding-left: 34px;
+    border-radius: 8px;
+    background-color: #B54D06;
+    color: #FDF8F0;
+
+
+}
+
+.image-box {
+    width: 596;
+    height: 460;
+    min-height: 460px;
+}
+
+.card-container-outer {
+    width: 1320;
+    height: 1059.58203125;
+    max-width: 1320px;
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 11.3px;
+
+
+}
+
+.heading2 {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 38.4px;
+    line-height: 61.44px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: #3E2415;
+    width: 1240;
+    height: 62;
+
+
+}
+
+.card-info {
+    width: 540;
+    height: 52;
+    max-width: 540px;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 25.59px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    margin-left: 400px;
+    color: #5C3D2E;
+
+
+
+}
+
+.card-container {
+    /* /* width: 100%; */
+    height: 52;
+    /* max-width: 540px; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 32px;
+
+
+}
+
+.card {
+    /* box-shadow: #3E2415; */
+    width: 392;
+    height: 408;
+    padding-top: 28px;
+    padding-right: 24px;
+    padding-bottom: 28px;
+    padding-left: 24px;
+    gap: 6px;
+    top: 36.7px;
+    border-radius: 12px;
+    background-color: white;
+
+}
+
+.cake-img {
+    width: 185;
+    height: 185;
+    max-width: 344px;
+    display: block;
+    margin: auto;
+    margin-left: 90px;
+    mix-blend-mode: Multiply;
+
+
+}
+
+.name {
+    width: 344;
+    height: 46;
+    padding-top: 14px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: #3E2415;
+
+
+
+}
+
+.price {
+    width: 344;
+    height: 41;
+    padding-bottom: 12px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 17.6px;
+    line-height: 28.16px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: #B54D06;
+
+
+}
+
+.Add-btn {
+    width: 344;
+    height: 47;
+    padding-top: 13px;
+    padding-right: 26px;
+    padding-bottom: 13px;
+    padding-left: 26px;
+    opacity: 1;
+    border-radius: 8px;
+    background-color: #B54D06;
+    color: #EEDEC8;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 15.2px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+
+
+}
+
+.discount-card {
+    justify-content: space-between;
+    /* padding-top: 56px; */
+    padding-right: 64px;
+    padding-left: 64px;
+    border-radius: 16px;
+    margin-left: 35px;
+    margin-right: 100px;
+    margin-top: 136px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #FDE8D0;
+
+
+}
+
+.descount-info {
+    display: flex;
+    flex-direction: column;
+    width: 574.3400268554688;
+    height: 193.70999145507812;
+    max-width: 580px;
+    margin-top: 79.14px;
+    margin-bottom: 79.14px;
+    gap: 13.4px;
+
+}
+
+.get-discount {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36.8px;
+    line-height: 46px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #3E2415;
+
+
+}
+
+.desc-caption {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16.8px;
+    line-height: 26.88px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #5C3D2E;
+
+}
+
+.order-btn {
+    width: max-content;
+
+}
+
+.doracake-image {
+    mix-blend-mode: Multiply;
+    margin-top: 40px;
+
+
+}
+
+.footer{
+    width: 1920;
+height: 370.5060119628906;
+padding-top: 64px;
+padding-right: 300px;
+padding-bottom: 28px;
+padding-left: 300px;
+
+    background-color: #3E2415;
+}
+
+.footer-container{
+    width: 1320;
+height: 278.5060119628906;
+max-width: 1320px;
+padding-right: 40px;
+padding-left: 40px;
+gap: 43.99px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+
+}
+.footer-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+}
+.first-box{
+    width: 340.8599853515625;
+height: 186.97000122070312;
+padding-bottom: 39.88px;
+gap: 11.09px;
+
+}
+.hd1{
+    color: #FDF8F0;
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 38.4px;
+letter-spacing: 0px;
+vertical-align: middle;
+margin-bottom: 10px;
+
+
+}
+.text{
+    color: #E6D5C3;
+
+}
+.Crumbs{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 38.4px;
+letter-spacing: 0px;
+vertical-align: middle;
+
+color: #F59E56;
+}
+.second-box{
+    width: 243.47824096679688;
+height: 183.36000061035156;
+left: 380.87px;
+padding-bottom: 10px;
+gap: 16px;
+
+
+}
+.hd2{
+    font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 17.6px;
+line-height: 28.16px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #FFFFFF;
+margin-bottom: 10px;
+
+}
+
+.menu-foot{
+    width: 243.47824096679688;
+height: 128.36000061035156;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+gap: 10px;
+
+
+}
+.mn{
+    color: #E6D5C3;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 24px;
+letter-spacing: 0px;
+vertical-align: middle;
+
+}
+
+.third-box{
+    width: 292.17388916015625;
+height: 184.1999969482422;
+left: 664.35px;
+padding-bottom: 50.2px;
+  display: flex;
+flex-direction: column;
+justify-content: start;
+gap: 9px;
+
+
+}
+.contact-us{
+    font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 17.6px;
+line-height: 28.16px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #FFFFFF;
+
+}
+.details{
+      display: flex;
+flex-direction: column;
+justify-content: start;
+gap: 9px;
+color: #E6D5C3;
+  
+
+}
+
+.address{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 24px;
+letter-spacing: 0px;
+vertical-align: middle;
+
+
+}
+.mobileno{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 24px;
+letter-spacing: 0px;
+vertical-align: middle;
+
+
+}
+
+.email{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 15px;
+line-height: 24px;
+letter-spacing: 0px;
+vertical-align: middle;
+
+
+}
+.forth-box{
+    width: 243.47824096679688;
+height: 187.3800048828125;
+left: 996.52px;
+padding-bottom: 100.38px;
+}
+.follow-section{
+    
+display: flex;
+flex-direction: column;
+gap: 16px;
+
+
+}
+.follow-us{
+    font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 17.6px;
+line-height: 28.16px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #FFFFFF;
+
+
+}
+
+.logo{
+    width: 243.47824096679688;
+height: 42;
+display: flex;
+flex-direction: row;
+justify-content: start;
+gap: 14px;
+
+
+}
+hr{
+
+}
+
+.copyright{
+    width: 1240;
+height: 48;
+padding-top: 24px;
+border-top: 1px solid #563420;
+color:  #E6D5C3;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14.1px;
+line-height: 22.53px;
+letter-spacing: 0px;
+text-align: center;
+vertical-align: middle;
+
+
+
+}
